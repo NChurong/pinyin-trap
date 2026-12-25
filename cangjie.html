@@ -240,7 +240,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justif
 .duo h3{margin:0 0 6px;font-size:1.1rem}.duo p{margin:6px 0 0;color:var(--muted);font-size:16px}
 .src{font-size:14px;color:var(--muted);margin-top:26px}
 </style>
-</head>
+<style>
+[data-support-box].sup{width:34px}
+[data-support-box] .sup-tab{display:block;position:relative;box-sizing:border-box;width:34px;height:86px;padding:0;writing-mode:horizontal-tb}
+[data-support-box] .sup-in{position:absolute;left:50%;top:50%;display:flex;align-items:center;gap:7px;line-height:1;white-space:nowrap;transform:translate(-50%,-50%) rotate(90deg)}
+[data-support-box] .sup-in svg{flex:none;width:12px;height:12px;margin:0;transform:rotate(-90deg)}
+[data-support-box] .sup-in span{line-height:1}
+.rail a{margin:0}
+</style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
@@ -356,7 +363,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justif
   <span><a href="mouth-guide.html">Mouth guide</a></span>
   <span>© Pinyin Trap · No ads. No tracking. No sign-up.</span>
 </div></footer>
-<div class="sup" data-support-box><a class="sup-tab" href="https://ko-fi.com/pinrong" target="_blank" rel="noopener" data-support aria-controls="sup-pop" aria-expanded="false" aria-label="Koha: support Pinyin Trap"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C12 20 3 14.5 3 8.8C3 6.1 5.1 4 7.7 4C9.5 4 11 5 12 6.5C13 5 14.5 4 16.3 4C18.9 4 21 6.1 21 8.8C21 14.5 12 20 12 20Z" fill="currentColor"/></svg><span>Koha</span></a><div class="sup-pop" id="sup-pop" role="dialog" aria-label="Koha: support Pinyin Trap" hidden><button type="button" class="sup-x" aria-label="Close">×</button><p class="sup-h">Koha: say thanks, any amount</p><p><b>Koha</b> is the Māori word for a gift. In New Zealand it often means “pay what you like”.</p><p>Pinyin Trap is made by one person in Wellington, a native Taiwan Mandarin speaker. No ads, no sign-up, nothing to buy.</p><p>Your koha helps me:</p><ul><li>record the sounds in my own voice</li><li>draw new mouth diagrams and posts</li><li>keep this site free for everyone</li></ul><a class="sup-go" href="https://ko-fi.com/pinrong" target="_blank" rel="noopener"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C12 20 3 14.5 3 8.8C3 6.1 5.1 4 7.7 4C9.5 4 11 5 12 6.5C13 5 14.5 4 16.3 4C18.9 4 21 6.1 21 8.8C21 14.5 12 20 12 20Z" fill="currentColor"/></svg>Give a koha on Ko-fi</a><p class="sup-s">Any amount. Opens Ko-fi in a new tab. Thank you!</p></div></div><script>
+<div class="sup" data-support-box><a class="sup-tab" href="https://ko-fi.com/pinrong" target="_blank" rel="noopener" data-support aria-controls="sup-pop" aria-expanded="false" aria-label="Koha: support Pinyin Trap"><span class="sup-in"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C12 20 3 14.5 3 8.8C3 6.1 5.1 4 7.7 4C9.5 4 11 5 12 6.5C13 5 14.5 4 16.3 4C18.9 4 21 6.1 21 8.8C21 14.5 12 20 12 20Z" fill="currentColor"/></svg><span>Koha</span></a><div class="sup-pop" id="sup-pop" role="dialog" aria-label="Koha: support Pinyin Trap" hidden><button type="button" class="sup-x" aria-label="Close">×</button><p class="sup-h">Koha: say thanks, any amount</p><p><b>Koha</b> is the Māori word for a gift. In New Zealand it often means “pay what you like”.</p><p>Pinyin Trap is made by one person in Wellington, a native Taiwan Mandarin speaker. No ads, no sign-up, nothing to buy.</p><p>Your koha helps me:</p><ul><li>record the sounds in my own voice</li><li>draw new mouth diagrams and posts</li><li>keep this site free for everyone</li></ul><a class="sup-go" href="https://ko-fi.com/pinrong" target="_blank" rel="noopener"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C12 20 3 14.5 3 8.8C3 6.1 5.1 4 7.7 4C9.5 4 11 5 12 6.5C13 5 14.5 4 16.3 4C18.9 4 21 6.1 21 8.8C21 14.5 12 20 12 20Z" fill="currentColor"/></svg>Give a koha on Ko-fi</span></a><p class="sup-s">Any amount. Opens Ko-fi in a new tab. Thank you!</p></div></div><script>
 (function () {   // Support 小卡：點分頁打開／再點、按 ×、點外面或 Esc 關掉
   var box = document.querySelector('[data-support-box]'); if (!box || box.hidden) return;
   var tab = box.querySelector('.sup-tab'), pop = box.querySelector('.sup-pop'), x = box.querySelector('.sup-x'), go = box.querySelector('.sup-go');
