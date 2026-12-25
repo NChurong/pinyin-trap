@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Chinese characters are built · 漢字六書 · Pinyin Trap</title>
+<link rel="canonical" href="https://nchurong.github.io/pinyin-trap/characters.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Pinyin Trap">
+<meta property="og:title" content="How Chinese characters are built · 漢字六書 · Pinyin Trap"><meta property="og:description" content="Pictures, pointers, idea combos and sound parts: the six ways Chinese characters work (六書), made simple, with pinyin and 注音.">
+<meta property="og:url" content="https://nchurong.github.io/pinyin-trap/characters.html"><meta property="og:image" content="https://nchurong.github.io/pinyin-trap/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="description" content="Pictures, pointers, idea combos and sound parts: the six ways Chinese characters work (六書), made simple, with pinyin and 注音.">
+<meta name="theme-color" content="#1479a8">
+<link rel="icon" href="data:image/png;base64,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HixfnG9t6HZWtfSXpcZmxek6hvxrXq98+egFidU2lsCHphSxGE53Or7x/P5tlY1zshPL85I+sQ2esA1suiWn4qElpcn/29ksyojVoN67eeHds3K6hvwHm3pWFqbMy4oHhB7edepn++oYDEQqRni8BUeMwn95uGH21n29nuD6GVk6JbujxuaP8K9vnPvmhrkmtUL4+75v0VFSypg37prz+JIpg05fnyc4Iy0uxJN4nfKp/ece31srMvpql30wAIuhpsPx4F9Onu91LchJNKrlVS393UO+O6dlPbOyJN2kJZQCGiGvKDbTUUSfXlFi0ii27K42ahQxKnmEJ4k65bOHGlKMmgfm5gl03MM0dvzo8IQ8e7D+0IXe24tT00yaCwOeA+e7pqbGvrx25srCFNEb+j9idLFKLxD6gwUFBqXsoZ0ndVgGAAKlJo385wfOrSpMscaoKaXj2uzBjhOdM13O7+869YltoDjZdMw28EF9R6ZZ/+K3Z917S46SZUQF8qUZDEBINO333ZIjZ/D9fz6hVbAMAMOAL8w7AmFrjHq8s9TseBRUazsdy16pcATCSjlb1+30hflta2dtnJ6lV8q+VHBG2CIGntBNM7IQQpvfPa6UMe4QtyAncVKCgY5//wJ7fRNI6At8/+GCarvd7g8VJhlLkk1rpqYtybfIGDwcYWC4jtTXFUZahexn++qK1YqX184azoSM5I4SNGYZEvY6usXCPBE+fXRXqQDRGG2enbs4LylRp9J92sctBl83khVkMRBK7yhOXVWYzDJY3MnnxedKU1aQE8T6kqRmHgAUDM426xp6XIeae7xhTsw6o8911OeY9TqlTCBUdOqYsWjMxQACpSKdEWVH/Js2p2/32Q4WgzVGfeMHcNQStLe+c3pq3K2TLJxA3jvXWZgUU5Js+nwv0xfZb3TD3bKfdufBiDO079d3shjm5yQMeEOvHrt4adArESBxP/NzErpd/p8fODvgC909PesnS4v3N3YHOWF2hvkqRuOnO+GLjcOOGluRxahVyDa8daSueygrTreyMDk5RnNl/9KNhR+zDTyy65RA6SeP3vZBQ1dxsik7TjdRE1His/nwfFdmrM4VjCzZdnDjzKwflxelGDVSz82LgdWVg7PqtY/coUjl95buqLGtK8sANAGAxKfS5Qo09LqmWo0ZT+5+Ze2sf5qV/elu6QjabzS7vE4JEpNehNDMJ3c9u6qsINHAAIidcROy9pzrKM+zrPljZYZJ+9LaWRGBiHNXE+Yoio4Ji+Hfb53yQlVT1cNL3zjZ0ub0Y5B6LhMQCnA8i3GfN3imy/nWhrlibyQGoAKPCBXCIRIOI0qBZRm1BjAAK5PCk8aAKEKLc5OePVTv8IfWl2X4IzwWr0pLiBOIWat8/cSlvHiDWasUVRIVhMbvbw7YWnSFxerMbIQQ7/UMHT8KGOf94jlNdh4lBK5hlpW9kb4WQChGLecEMnvrPr1KBtJ373xmlOiy3be6KEUcXUAAVBCCHW3hvh7rhu94G+q4oaG4JcvcNSc9dad5t0sKCRJPkl4p23XvfF+ERxO6xDGO5Bj1FReJCgKwLKs3AINdx4+Gerv1xSXyWDNWKkf1GG80WGUxnpluRjfTEr89MAwVhHBfb8DWknzPZioICGNvYz3lecyy0r4/SBw+uRnQfGaeWggGNNl5iavXUIFEHIMR+6A6M9u66Tu+xgYhGJAUEDMhjU1fqpg4zlA63VNXO/RJVcp9D2oLijp//yKiNOH2taOyYl/fV3RRSikFhkEYA8MgAPF3KpBRTYGyX1c+jEbrOX1Kk19gzcgKtNlcJ4/Fli9DlLpOHdNOKoi+ogshhLz1dbzbhTCDKBlOcQMgAH3JdKxQRAF9pTrMJkYLkZEzijCal8FEJSj6oskooCigKKAooCigKKAooOiKAooCigKSfv0Pm+BYEXdAlWwAAAAASUVORK5CYII=">
+<style>
+:root{--ink:#2b251d;--muted:#6b6355;--paper:#fbf8f1;--card:#fffdf8;--line:#e7dcc6;--blue:#1479a8;--blue-dk:#0f5f85;--red:#c63a2f;--navy:#1e3a8a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);line-height:1.6;font-size:18px;
+ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+[lang="zh-Hant"]{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+a{color:var(--blue)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;border-radius:8px}
+.skip:focus{left:12px;z-index:9}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(6px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:6px}
+.word{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:.24em;color:var(--blue);font-size:15px;white-space:nowrap}
+nav a{margin-left:18px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+nav a:hover{color:var(--blue)}
+nav a[aria-current="page"]{color:var(--blue);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.menu{display:none;position:relative}
+.menu summary{list-style:none;cursor:pointer;font-weight:700;font-size:15px;padding:7px 16px;border:1.5px solid var(--line);border-radius:999px;background:#fff;color:var(--ink)}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.menu[open] summary{border-color:var(--blue);color:var(--blue)}
+.menu .list{position:absolute;right:0;top:calc(100% + 10px);min-width:210px;display:grid;gap:2px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(43,37,29,.12)}
+.menu .list a{margin:0;padding:10px 12px;border-radius:10px}
+.menu .list a:hover,.menu .list a[aria-current="page"]{background:#eef6fa;text-decoration:none}
+@media (max-width:720px){nav.main{display:none}.menu{display:block}}
+@media (max-width:380px){.word{letter-spacing:.14em;font-size:14px}}
+section{padding:64px 0}
+.band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;gap:28px;align-items:center}
+@media (min-width:860px){.hero .wrap{grid-template-columns:1.25fr .75fr}}
+.eyebrow{margin:0 0 12px;font-weight:700;letter-spacing:.14em;font-size:13px;color:var(--muted);text-transform:uppercase}
+h1{font-size:clamp(2.1rem,6.2vw,3.5rem);line-height:1.08;letter-spacing:-.01em;margin:0}
+h1 span{color:var(--blue)}
+.lead{font-size:clamp(1.05rem,2.4vw,1.25rem);color:var(--muted);margin:18px 0 0;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:.8em 1.3em;border-radius:999px;border:2px solid var(--blue);color:var(--blue);font-weight:700;text-decoration:none;font-size:16px}
+.btn.primary{background:var(--blue);color:#fff}
+.btn:hover{background:var(--blue-dk);border-color:var(--blue-dk);color:#fff}
+.small{color:var(--muted);font-size:14px;margin-top:12px}
+.hero-art img{width:100%;max-width:min(360px,68vw);height:auto;display:block;margin:0 auto;border-radius:12px}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.15;margin:0}
+.sub{color:var(--muted);margin:10px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-bottom:1px solid var(--line)}
+.card h3{font-size:1.1rem;margin:16px 18px 4px;line-height:1.3}
+.card p{margin:0 18px 18px;color:var(--muted);font-size:16px}
+.steps{list-style:none;counter-reset:s;padding:0;margin:28px 0 0;display:grid;gap:16px}
+@media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px 20px 72px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;
+ font-weight:800;display:flex;align-items:center;justify-content:center}
+.why{display:grid;gap:8px;margin-top:22px;max-width:46em}
+.why p{margin:0 0 10px}
+.zy-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px;max-width:380px}
+.zt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+.zt b{display:block;font-size:42px;line-height:1.1;color:var(--navy);font-weight:500}
+.zt i{font-weight:700}
+.guide{text-align:center}
+.guide p{max-width:36em;margin:12px auto 24px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+
+.pathbar{background:var(--paper);border-bottom:1px solid var(--line)}
+.pathbar .wrap{display:flex;align-items:center;gap:10px;padding-top:8px;padding-bottom:8px}
+.pathbar .lab{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.pathbar ol{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:4px;min-width:0}
+.pathbar li{display:flex;align-items:center;white-space:nowrap}
+.pathbar li + li::before{content:"";width:18px;height:2px;background:var(--line);margin:0 4px 0 0}
+.pathbar a{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--muted);font-weight:700;font-size:14px;padding:3px 10px 3px 3px;border-radius:999px}
+.pathbar .n{width:22px;height:22px;border-radius:50%;background:#fff;border:1.5px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.pathbar a:hover{color:var(--blue)}
+.pathbar a[aria-current="step"]{color:var(--blue);background:#fff;box-shadow:inset 0 0 0 1.5px var(--blue)}
+.pathbar a[aria-current="step"] .n{background:var(--blue);border-color:var(--blue);color:#fff}
+.pathbar a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (max-width:430px){.pathbar .lab,.pathbar .long{display:none}.pathbar li + li::before{width:8px}.pathbar a{font-size:13px;gap:5px;padding-right:7px}}
+@media (max-width:370px){.pathbar a{font-size:12.5px;gap:4px;padding:2px 5px 2px 2px}.pathbar .n{width:20px;height:20px;font-size:11px}.pathbar li + li::before{width:6px;margin-right:3px}.pathbar ol{gap:2px}}
+@media (max-width:340px){.pathbar li:not(.cur) .t{display:none}.pathbar li:not(.cur) a{padding-right:2px}}
+.rail{display:none}
+.rail:not([hidden]){display:flex;flex-direction:column;align-items:center;position:fixed;right:5px;top:124px;bottom:150px;width:14px;z-index:30;pointer-events:none}
+.rail ol{position:relative;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;width:14px;pointer-events:auto}
+.rail ol::before,.rail .fill{content:"";position:absolute;left:6px;top:5px;bottom:5px;width:2px;border-radius:2px}
+.rail ol::before{background:#e7dcc6}
+.rail .fill{background:var(--blue);transform-origin:top;transform:scaleY(0)}
+.rail li{position:relative;z-index:1;width:14px;height:10px;display:flex;align-items:center;justify-content:center}
+.rail a{position:relative;display:flex;align-items:center;justify-content:center;width:14px;height:14px;flex:0 0 14px;border-radius:50%;text-decoration:none}
+.rail .dot{width:7px;height:7px;border-radius:50%;background:#fff;border:1.5px solid #d6c9b0;transition:transform .2s,background-color .2s,border-color .2s}
+.rail a.done .dot{background:var(--blue);border-color:var(--blue)}
+.rail a.cur .dot{background:var(--blue);border-color:var(--blue);transform:scale(1.45);box-shadow:0 0 0 3px rgba(20,121,168,.16)}
+.rail a:hover .dot{border-color:var(--blue)}
+.rail .tip{position:absolute;right:calc(100% + 8px);top:50%;transform:translateY(-50%);white-space:nowrap;background:#fff;border:1px solid var(--line);border-radius:8px;
+ padding:3px 9px;font-size:12.5px;font-weight:600;color:var(--ink);box-shadow:0 6px 16px rgba(43,37,29,.12);opacity:0;pointer-events:none;transition:opacity .15s}
+.rail a:hover .tip,.rail a:focus-visible .tip{opacity:1}
+.rail a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.rail .tail{flex:1;width:0;margin-top:8px;border-left:2px dotted #e7dcc6}
+@media (min-width:1280px){
+ .rail:not([hidden]){right:48px;top:150px;width:24px}
+ .rail ol{width:24px}
+ .rail ol::before,.rail .fill{left:11px;top:6px;bottom:6px}
+ .rail li{width:24px;height:12px}
+ .rail a{width:24px;height:24px;flex-basis:24px}
+ .rail .dot{width:9px;height:9px;border-width:2px}
+ .rail a.cur .dot{box-shadow:0 0 0 4px rgba(20,121,168,.16)}
+ .rail .tail{margin-top:10px}
+}
+@media print{.rail,.pathbar{display:none}}
+.nextstep{padding:44px 0}
+.nx{display:grid;gap:16px;align-items:center}
+@media (min-width:760px){.nx{grid-template-columns:1.5fr 1fr}}
+.nx-main{display:block;background:var(--blue);color:#fff;border-radius:18px;padding:20px 24px;text-decoration:none;box-shadow:0 10px 26px rgba(20,121,168,.22)}
+.nx-main small{display:block;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px;opacity:.88}
+.nx-main b{display:block;font-size:clamp(1.4rem,4vw,1.9rem);line-height:1.2;margin-top:4px}
+.nx-main span{display:block;margin-top:4px;opacity:.95}
+.nx-main:hover{background:var(--blue-dk)}
+.nx-main:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.nx-side{display:flex;flex-direction:column;gap:10px}
+.nx-side a{font-weight:700;text-decoration:none}
+.pathcards{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.pathcards li{position:relative}
+.pathcards a{display:flex;flex-direction:column;gap:6px;height:100%;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;
+ text-decoration:none;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.pathcards a:hover{border-color:var(--blue);box-shadow:0 10px 26px rgba(20,121,168,.12)}
+.pathcards a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.pathcards .n{width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.pathcards b{font-size:1.2rem;line-height:1.25}
+.pathcards .d{color:var(--muted);font-size:16px}
+@media (min-width:760px){.pathcards li + li::before{content:"→";position:absolute;left:-9px;top:50%;transform:translate(-50%,-50%);color:var(--muted);font-weight:800}}
+
+.sup{position:fixed;right:0;bottom:18px;z-index:45}
+.sup[hidden]{display:none}
+.sup-tab{display:flex;align-items:center;gap:7px;writing-mode:vertical-rl;padding:12px 7px;border-radius:10px 0 0 10px;background:rgba(246,243,236,.96);
+ border:1px solid #e0d8ca;border-right:0;color:#6b6355;font-size:13px;font-weight:600;letter-spacing:.08em;text-decoration:none;
+ box-shadow:-2px 2px 8px rgba(43,37,29,.07);transition:color .2s,border-color .2s}
+.sup-tab svg{flex:0 0 auto}
+.sup-tab:hover,.sup-tab[aria-expanded="true"]{color:#1479a8;border-color:#1479a8}
+.sup-tab:focus-visible{outline:3px solid #c63a2f;outline-offset:2px}
+.sup-pop{position:absolute;right:calc(100% + 10px);bottom:0;width:min(300px,calc(100vw - 64px));background:#fff;border:1px solid #e7dcc6;border-radius:16px;
+ padding:16px 18px 14px;box-shadow:0 16px 40px rgba(43,37,29,.16);color:#2b251d;font-size:15px;line-height:1.5;text-align:left}
+.sup-pop[hidden]{display:none}
+.sup-pop p{margin:0 0 8px}.sup-pop .sup-h{font-size:17px;font-weight:800;margin-right:22px}
+.sup-pop ul{margin:0 0 12px;padding-left:20px}.sup-pop li{margin:2px 0}
+.sup-pop .sup-s{margin:8px 0 0;font-size:13px;color:#6b6355}
+.sup-go{display:flex;align-items:center;justify-content:center;gap:7px;padding:10px 14px;border-radius:999px;background:#1479a8;color:#fff;font-weight:700;text-decoration:none}
+.sup-go:hover{background:#0f5f85}.sup-go:focus-visible{outline:3px solid #c63a2f;outline-offset:2px}
+.sup-x{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:transparent;color:#6b6355;font-size:20px;line-height:1;cursor:pointer}
+.sup-x:hover{background:#f4efe6}.sup-x:focus-visible{outline:3px solid #c63a2f;outline-offset:1px}
+@media (min-width:1280px){.sup{right:44px;bottom:20px}.sup-tab{border-radius:10px;border-right:1px solid #e0d8ca}}
+@media print{.sup{display:none}}
+
+.cursor-ring{position:fixed;left:0;top:0;width:28px;height:28px;margin:-14px 0 0 -14px;border:2px solid rgba(20,121,168,.55);border-radius:50%;
+ pointer-events:none;z-index:99;opacity:0;transition:width .18s,height .18s,margin .18s,background-color .18s,border-color .18s,opacity .2s}
+.cursor-ring.on{opacity:1}.cursor-ring.off{opacity:0}
+.cursor-ring.link{width:54px;height:54px;margin:-27px 0 0 -27px;background-color:rgba(20,121,168,.10);border-color:rgba(20,121,168,.3)}
+.cursor-ring.down{width:20px;height:20px;margin:-10px 0 0 -10px}
+
+.kai,[lang="zh-Hant"].kai{font-family:"Kaiti TC","BiauKai","DFKai-SB","標楷體","STKaiti","KaiTi",serif}
+.type{margin-top:44px}
+.type-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.type-head .zh{font-size:40px;line-height:1;color:var(--navy)}
+.type-head .py{font-style:italic;font-weight:700}
+.type-head .zz{color:var(--muted)}
+.type-head h3{margin:0;font-size:1.35rem}
+.type p.idea{margin:6px 0 0;font-weight:600}.type p.note{margin:2px 0 0;color:var(--muted);font-size:16px}
+.ex-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 14px;text-align:center}
+.ex .row{display:flex;align-items:center;justify-content:center;gap:10px;min-height:108px}
+.ex .arrow{color:var(--muted);font-size:24px}
+.ex .big{font-size:76px;line-height:1;color:var(--ink)}
+.ex .part{display:inline-flex;flex-direction:column;align-items:center;font-size:46px;line-height:1.05}
+.ex .part small{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12px;color:var(--muted);margin-top:4px;letter-spacing:.02em}
+.ex .part.m{color:var(--blue)}.ex .part.s{color:var(--red)}
+.ex .plus{color:var(--muted);font-size:22px}
+.ex .say{margin-top:10px;font-size:15px}.ex .say i{font-weight:700}.ex .say .zz{color:var(--navy);margin-left:6px}
+.ex .mean{color:var(--muted);font-size:15px}
+.key{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:14px;font-weight:700}
+.key .m{color:var(--blue)}.key .s{color:var(--red)}
+.fam{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:20px}
+.fam .f{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center}
+.fam .f.base{border:2px solid var(--red)}
+.fam .f b{display:block;font-size:52px;line-height:1.1;font-weight:400}
+.fam .f i{font-weight:700}.fam .f .zz{display:block;color:var(--navy);font-size:15px}
+.fam .f small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.fam .f.change i{color:var(--red)}
+.other{display:grid;gap:16px;margin-top:20px}
+@media (min-width:760px){.other{grid-template-columns:1fr 1fr}}
+.other .o{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.other .o h3{margin:0;font-size:1.1rem}.other .o .zh{font-size:30px;color:var(--navy);margin-right:8px}
+.other .o p{margin:8px 0 0;color:var(--muted);font-size:16px}
+.quiz{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 20px;max-width:560px;margin:22px auto 0;text-align:center}
+.quiz .count{color:var(--muted);font-size:14px;font-weight:700;letter-spacing:.08em}
+.quiz .q-ch{font-size:104px;line-height:1.1;margin-top:6px}
+.quiz .q-say i{font-weight:700}.quiz .q-say .zz{color:var(--navy);margin-left:6px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.choices button{font:inherit;font-size:16px;padding:12px 8px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-weight:700}
+.choices button:hover{border-color:var(--blue)}
+.choices button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.choices button.right{border-color:#2f6b3c;background:#e9f5ec}
+.choices button.wrong{border-color:var(--red);background:#fdecea}
+.choices button span{display:block;font-weight:500;font-size:13px;color:var(--muted)}
+.fb{min-height:52px;margin-top:14px;font-size:16px}
+.side{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.side h4{margin:0;font-size:1rem}.side p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.side-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.sd{display:flex;align-items:center;gap:8px;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;flex-wrap:wrap}
+.sd .kai{font-size:38px;line-height:1}.sd .s2{color:var(--blue)}.sd .to{color:var(--muted)}
+.sd small{flex-basis:100%;text-align:center;color:var(--muted);font-size:13px;line-height:1.35}
+.fb b.ok{color:#2f6b3c}.fb b.no{color:var(--red)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Pinyin Trap home"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAQEElEQVR42u2ceXhV5ZnAv/c75+5b7k1ulnuz74SEkIRNlpYtCLIUnYEiAjrW4jhaO1rasU6fVu2o3Z6iFtdOrYpUO2XRosMamwjIkhACCUmAcLPv997cfTvnfN/8cSJjMY4EkhN07vfkjzznSc797u+837u/ByilKLq+eOEogiigKKAooCigKKAooCigKKDoigKKAooCknyxN34Lgdws8S4GhAHG9p4QjebHS4IoRQAoyAm/rmjocQcIQmjiUGMMlKL52Ql3lmUQSsdQjm70iPnC3PNVTQtzklJNakQBgeRsKKIIEUoPNvf0uAPryjIoRWO4jesHRBAFijpdfqNa/pd7v9ntDvjDPIOlJgQIBTkhx6y/rcD6b389DWiM1dANACJUxuC3q23FFpPDH/7v812lKbEIjb2a/NIVEcg7ta23FVh7PcHTnY6ylFieUHasHhUdzSKUEkIFQiK8QClt6nMpH91+rtt5sLm71x2gE7cOX+jpcQUe31s79Zd7xSucIAiEEHKjd8ajlWcAhAFkDG7odc3duu8nt05JMWpcAS5Rr+IJJXQCfgRCZ6TFHb7Y+/SKEkrp6tc+igiExRgD3Lg0j87MBzjBG+Lanb53Trf+4ZOLWxYXPlZe9Napy+tK0zVyFgFIr6MRQqLZOtcz1OrwLcmzLH3pUKfbv2VR4aLcpDiNwqCSsRiPOyDxVD+1/+wLVU2xGkWRxfijRYUpRs2H57tWTE5O1KtEqz9RS2R0rHWgxx1cNsm6s67t98cv9XqCEZ7svHf+rPQ4gdDrMyCjU9I97uCi3KT/XD87GBHOdDvbnL5vl6brFLJrpCP63OPh72IAQumcjPgLA54959oLk4wHHyh3hyKzn9vnj3DSxWKE0rRYrTvI/bWhMz9ev7ZkFHQQQgwGFgMGoBSNeXwiMsqL1981LZPBsOO0LUYlNyhlUpt5gdAgx8/JjE8zaXlCWHxN0kARQhTtb+puGfTMy06YajUBgjE/lSJ6hFBJsmnQF3KHODQhfhAGCEQ4Sq/1pIieLU/plvdqGtvthhj17Iz4X6wqnWIxjm1YgBACQKJ4coQyY3Fn9rqflbiVa3QOBEJZDCsKk7UKmcMf2t/U3dTvPvqvSy0G9ZgzGt7eVysfJJI0qRVaBauQMXFaZa870NzvBoRu8mwCK83HMACE0v1N3ef7XAwAL5AEvaowKWZCQpObToIESgFQbaezttM5NzOBIuQLc7fmWxJ0KoHQm5uPNBJEEQK047QNABFKQ5ygkrP3z8m9xn+llFI6rOkpQgxI6rGPOyBKEcbgCkZ21bWnmjS+MOcORNZNyyhLiSX077xbKobOCF3BgQEBAMDVaabx0OsTBkiglAX4c21bp91bWpLe3O9WyphH5heIQSaFYf097F6LsvGZ7x7mSb83aHN4m/vd9T2ueJ1y8+zcJAkjG3bcxQdQgOO3VjZaY3UKFl/oc62bljkjLQ4hhBm4ygW1+8N9nmC709di914a9LQMetuHfA5/JMjxhFCCKMeRt6tte+5bMDkpRho5YsddfDBs/VvThT7XhhnZJ9oG43Wq/1hewhNq94UGfKHOIb/N4bPZvZft3lanr98b8oQinEAYjHUKNk6jTNCpcs16GYMFQmM1ist275GLvb+qaHhrw1yBIgnyl+y4Rtgshr9d6vtNRcPtU9Pqe4Zsdq/VqHlo58l2p9/hD3tCXFgQMAKVnIlRyU0q+aQEg1bBqmUsAOIE4gpGBnyhS4MeQOAJcwtzEp2BMGaZIosRIYnS3+z40QGAxj7Xmtcr8xIMVoN6KBBZWmANcYIrEDFrFRaDSs4wchYrWYYnxBfm3aFIvzd4YSDiC/NBjicUKVgcp1Fa9Gqbw5uoU7IYWga9+YmGB+bkUakcqPEDhFhAJ9vsjkBEPuRvGfSKiSs5g1kG/BE+LJBAmPeEuUCEFwhVsIxJLbcY1FMsxoxYbUasNs2otRjU6bGaX1Wcf2bf2XlZCW1Of5jjH5qXr1Ww153fuVkAiZufmxVv1ig8IU4lY/o8wTBPBEIQQio5a1IrUmLUufH6/ARDfoIhx6y3GFQmteKq+1wa9Gyrasow61UypqnPVZoad8/MbEIpxl9xMy9mZ3LM+j/d/Y2Hd51y+EL5CYbsOF1BYkx+giHHrEs1auO0ihHPJqHDVROWgUf31HhDXHm+5XyfixPIT5cWq2SMQKhk5SV2PCvlQCldnJdUvWV5rzuQHKNRypgRc4xiLUD0gjAABiQQKmfx9mrbB/UdZWnmiEAae4bWlGZ8qyhFoFTK6tv4mnkAIJRq5Gy2WX/lIicQMbuIAUb8qqKH3THk//He00aNMi9ef/hCr1mnenZlKUVS127x+Fc+gSI04At9953j6988UtnSL2OwjMGAQBgp00ERIhRRhB7ZXd3t9M/Nirc5vAMu/xO3Tc2K0xFCJY7+sQSlc14g97x9zB/hqzvsC57bt/zVioqLvQDDOZCrktNiau35yqbdp1tnZcUzACdsgyunpv3znFyBSKebJQJEKcUAzkD448v9hFK9UjY/z1Ldbl+87eCKVyuqWvoxAAYQyHDxSaRzxDbw2Ps1+VZjdpy+4mJvslHzu3+YgUcIWr/6gEQdZNYqn1hWvK+x60yXc9AXLM+3LCuwVrb0L9x24M43Pz7T5WQwiK4zg6HbFbjrjY9jtcqZ6eaKi72BCP/CP85IM2kFyQ+XREdMlJEtCyeff3z1T5cWO/zhP1Xb+r2hO4pTZ6Wb361pnf+7Az94r6bfG5Ix2B/m1/6xyhOKlOdbqlr6e12BHy4qvH1KKk+o9H0jkuakCaXJMeonlhXX/HDFlsWTLwx43q1tNShl68oy9ArZbw81fPOF/Tvr2r/77vHqdvvq4rTjrYPtTt/SydanbpsqjFF94qbOSYs+EaHIalD/+lvTNk3PenL/2V21bRlm/YLcxMt2b02HY/1bRxQsXlOafqrdftnuyTbr/nDnbBmDCZ3ItKx0Xa4AwGCglAqEFlmMO++dv+f+hQoWbz912aCUL5+cbFTJyvMsjX3uNqcv1ah9e+M8i0E9UapnwtqARUyidV9dlFq9Zflj5UUHm7ub+90/WlwU5oX63iEMMC01Vkyqof+ffdKiUAiEahUyBkCGITtO91+1rTyhyyZZlSzzfn1n+UuHLg54GAwT22Y8MYDEg8MTsmn70ac/PLNscspQMNLQ6zrc3DPgDd06yZIZqz3c1LNw28F3a1sZDIDQRFGaAECizR7whla99tH2E5fumJbp9IerO+wqGbuyKKW2y/HRxb5iq2lRftJQILxh+9FH91SHeUH0J7/mgCgd9pVrOx0Lth042NRzR1nGUCB8om2QwfiZlSXv3bfg9fWzgxy/+2w7IFg+OTlBp9z60fllr1RctnsZDLzkjKQDJNZXGQzbqy8vfvFQy6B3TWm60x+ubOk3qOQ7Ns7bPDuXJ3Tj9KwD/1KebdYfbu5u6ncvyEnMT4ypaukrf/HQgeYeFkstR1i6YwXgj/Df23lq05tHlDJmTUla55C/srmn2Grc98Ci1VNSxC4/ntCZaXGHHixfnG9t6HZWtfSXpcZmxek6hvxrXq98+egFidU2lsCHphSxGE53Or7x/P5tlY1zshPL85I+sQ2esA1suiWn4qElpcn/29ksyojVoN67eeHds3K6hvwHm3pWFqbMy4oHhB7edepn++oYDEQqRni8BUeMwn95uGH21n29nuD6GVk6JbujxuaP8K9vnPvmhrkmtUL4+75v0VFSypg37prz+JIpg05fnyc4Iy0uxJN4nfKp/ece31srMvpql30wAIuhpsPx4F9Onu91LchJNKrlVS393UO+O6dlPbOyJN2kJZQCGiGvKDbTUUSfXlFi0ii27K42ahQxKnmEJ4k65bOHGlKMmgfm5gl03MM0dvzo8IQ8e7D+0IXe24tT00yaCwOeA+e7pqbGvrx25srCFNEb+j9idLFKLxD6gwUFBqXsoZ0ndVgGAAKlJo385wfOrSpMscaoKaXj2uzBjhOdM13O7+869YltoDjZdMw28EF9R6ZZ/+K3Z917S46SZUQF8qUZDEBINO333ZIjZ/D9fz6hVbAMAMOAL8w7AmFrjHq8s9TseBRUazsdy16pcATCSjlb1+30hflta2dtnJ6lV8q+VHBG2CIGntBNM7IQQpvfPa6UMe4QtyAncVKCgY5//wJ7fRNI6At8/+GCarvd7g8VJhlLkk1rpqYtybfIGDwcYWC4jtTXFUZahexn++qK1YqX184azoSM5I4SNGYZEvY6usXCPBE+fXRXqQDRGG2enbs4LylRp9J92sctBl83khVkMRBK7yhOXVWYzDJY3MnnxedKU1aQE8T6kqRmHgAUDM426xp6XIeae7xhTsw6o8911OeY9TqlTCBUdOqYsWjMxQACpSKdEWVH/Js2p2/32Q4WgzVGfeMHcNQStLe+c3pq3K2TLJxA3jvXWZgUU5Js+nwv0xfZb3TD3bKfdufBiDO079d3shjm5yQMeEOvHrt4adArESBxP/NzErpd/p8fODvgC909PesnS4v3N3YHOWF2hvkqRuOnO+GLjcOOGluRxahVyDa8daSueygrTreyMDk5RnNl/9KNhR+zDTyy65RA6SeP3vZBQ1dxsik7TjdRE1His/nwfFdmrM4VjCzZdnDjzKwflxelGDVSz82LgdWVg7PqtY/coUjl95buqLGtK8sANAGAxKfS5Qo09LqmWo0ZT+5+Ze2sf5qV/elu6QjabzS7vE4JEpNehNDMJ3c9u6qsINHAAIidcROy9pzrKM+zrPljZYZJ+9LaWRGBiHNXE+Yoio4Ji+Hfb53yQlVT1cNL3zjZ0ub0Y5B6LhMQCnA8i3GfN3imy/nWhrlibyQGoAKPCBXCIRIOI0qBZRm1BjAAK5PCk8aAKEKLc5OePVTv8IfWl2X4IzwWr0pLiBOIWat8/cSlvHiDWasUVRIVhMbvbw7YWnSFxerMbIQQ7/UMHT8KGOf94jlNdh4lBK5hlpW9kb4WQChGLecEMnvrPr1KBtJ373xmlOiy3be6KEUcXUAAVBCCHW3hvh7rhu94G+q4oaG4JcvcNSc9dad5t0sKCRJPkl4p23XvfF+ERxO6xDGO5Bj1FReJCgKwLKs3AINdx4+Gerv1xSXyWDNWKkf1GG80WGUxnpluRjfTEr89MAwVhHBfb8DWknzPZioICGNvYz3lecyy0r4/SBw+uRnQfGaeWggGNNl5iavXUIFEHIMR+6A6M9u66Tu+xgYhGJAUEDMhjU1fqpg4zlA63VNXO/RJVcp9D2oLijp//yKiNOH2taOyYl/fV3RRSikFhkEYA8MgAPF3KpBRTYGyX1c+jEbrOX1Kk19gzcgKtNlcJ4/Fli9DlLpOHdNOKoi+ogshhLz1dbzbhTCDKBlOcQMgAH3JdKxQRAF9pTrMJkYLkZEzijCal8FEJSj6oskooCigKKAooCigKKAooOiKAooCigKSfv0Pm+BYEXdAlWwAAAAASUVORK5CYII=" alt="" width="40" height="40"><span class="word">PINYIN TRAP</span></a>
+  <nav class="main" aria-label="Main"><a href="sounds.html">Sounds</a><a href="zhuyin.html"><span lang="zh-Hant">注音</span> Basics</a><a href="characters.html" aria-current="page">Characters</a><a href="plan.html">My checklist</a></nav>
+  <details class="menu"><summary>Menu</summary><nav class="list" aria-label="Main"><a href="index.html">Home</a><a href="sounds.html">Sounds</a><a href="zhuyin.html"><span lang="zh-Hant">注音</span> Basics</a><a href="characters.html" aria-current="page">Characters</a><a href="plan.html">My checklist</a></nav></details>
+</div></header><nav class="pathbar" aria-label="Learning path"><div class="wrap"><span class="lab">Path</span><ol><li><a href="sounds.html" aria-label="Step 1: Sounds 發音"><span class="n">1</span><span class="t">Sounds</span></a></li><li><a href="zhuyin.html" aria-label="Step 2: 注音 Basics"><span class="n">2</span><span class="t"><span lang="zh-Hant">注音</span><span class="long"> Basics</span></span></a></li><li class=cur><a href="characters.html" aria-label="Step 3: Characters 漢字" aria-current=step><span class="n">3</span><span class="t">Characters</span></a></li></ol></div></nav><nav class="rail" aria-label="On this page" hidden><ol></ol><span class="tail" aria-hidden="true"></span></nav>
+
+<main id="main">
+<section class="hero"><div class="wrap" style="display:block">
+  <p class="eyebrow"><span lang="zh-Hant">漢字六書</span> · Chinese characters</p>
+  <h1>How Chinese characters<br><span>are built</span></h1>
+  <p class="lead">Almost 2,000 years ago, Xu Shen’s dictionary <span lang="zh-Hant">說文解字</span> explained six ways characters work: the <span lang="zh-Hant">六書</span>. Four of them show how a character is built. Learn them, and characters stop looking random.</p>
+  <div class="cta"><a class="btn primary" href="#quiz">Try the 5-question quiz</a><a class="btn" href="index.html">Back to Pinyin Trap</a></div>
+</div></section>
+
+<section class="band" id="types"><div class="wrap">
+  <h2>Four ways to build a character</h2>
+  <p class="sub">Every example shows the pinyin and the <span lang="zh-Hant">注音</span>.</p>
+  <div class="type" id="pictures"><div class="type-head"><span class="zh kai" lang="zh-Hant">象形</span><span class="py">xiàngxíng</span><span class="zz" lang="zh-Hant">ㄒㄧㄤˋ ㄒㄧㄥˊ</span><h3>Pictures</h3></div><p class="idea">Draw the thing.</p><p class="note">The oldest characters started as simple drawings.</p><div class="ex-grid"><div class="ex"><div class="row"><svg viewBox="0 0 120 120" width="92" height="92" role="img" aria-label="drawing of sun"><circle cx="60" cy="60" r="38" fill="none" stroke="#2b251d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="60" r="6" fill="#2b251d"/></svg><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">日</span></div><div class="say"><i>rì</i><span class="zz" lang="zh-Hant">ㄖˋ</span> · sun</div></div><div class="ex"><div class="row"><svg viewBox="0 0 120 120" width="92" height="92" role="img" aria-label="drawing of mountain"><path d="M10 96L38 46L52 68L62 24L76 60L88 44L110 96Z" fill="none" stroke="#2b251d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">山</span></div><div class="say"><i>shān</i><span class="zz" lang="zh-Hant">ㄕㄢ</span> · mountain</div></div><div class="ex"><div class="row"><svg viewBox="0 0 120 120" width="92" height="92" role="img" aria-label="drawing of tree"><path d="M60 12V108M60 48L30 22M60 48L90 22M60 84L32 106M60 84L88 106" fill="none" stroke="#2b251d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">木</span></div><div class="say"><i>mù</i><span class="zz" lang="zh-Hant">ㄇㄨˋ</span> · tree</div></div></div></div><div class="type" id="pointers"><div class="type-head"><span class="zh kai" lang="zh-Hant">指事</span><span class="py">zhǐshì</span><span class="zz" lang="zh-Hant">ㄓˇ ㄕˋ</span><h3>Pointers</h3></div><p class="idea">Add a mark that points at an idea.</p><p class="note">The red mark is the “pointer”.</p><div class="ex-grid"><div class="ex"><div class="row"><svg viewBox="0 0 120 120" width="92" height="92" role="img" aria-label="drawing of above"><path d="M16 84H104" fill="none" stroke="#2b251d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 50H74" fill="none" stroke="#c63a2f" stroke-width="7" stroke-linecap="round"/></svg><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">上</span></div><div class="say"><i>shàng</i><span class="zz" lang="zh-Hant">ㄕㄤˋ</span> · above</div></div><div class="ex"><div class="row"><svg viewBox="0 0 120 120" width="92" height="92" role="img" aria-label="drawing of below"><path d="M16 36H104" fill="none" stroke="#2b251d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 70H74" fill="none" stroke="#c63a2f" stroke-width="7" stroke-linecap="round"/></svg><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">下</span></div><div class="say"><i>xià</i><span class="zz" lang="zh-Hant">ㄒㄧㄚˋ</span> · below</div></div><div class="ex"><div class="row"><svg viewBox="0 0 120 120" width="92" height="92" role="img" aria-label="drawing of root, origin"><path d="M60 12V108M60 48L30 22M60 48L90 22M60 84L32 106M60 84L88 106" fill="none" stroke="#2b251d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 96H80" fill="none" stroke="#c63a2f" stroke-width="7" stroke-linecap="round"/></svg><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">本</span></div><div class="say"><i>běn</i><span class="zz" lang="zh-Hant">ㄅㄣˇ</span> · root, origin</div></div></div></div><div class="type" id="combos"><div class="type-head"><span class="zh kai" lang="zh-Hant">會意</span><span class="py">huìyì</span><span class="zz" lang="zh-Hant">ㄏㄨㄟˋ ㄧˋ</span><h3>Idea combos</h3></div><p class="idea">Put two meanings together.</p><p class="note">Read the parts, and the meaning often follows.</p><div class="ex-grid"><div class="ex"><div class="row"><span class="part kai" lang="zh-Hant">亻<small>人 · person</small></span><span class="plus">+</span><span class="part kai" lang="zh-Hant">木<small>tree</small></span><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">休</span></div><div class="say"><i>xiū</i><span class="zz" lang="zh-Hant">ㄒㄧㄡ</span> · to rest</div><div class="mean">a person leaning on a tree</div></div><div class="ex"><div class="row"><span class="part kai" lang="zh-Hant">日<small>sun</small></span><span class="plus">+</span><span class="part kai" lang="zh-Hant">月<small>moon</small></span><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">明</span></div><div class="say"><i>míng</i><span class="zz" lang="zh-Hant">ㄇㄧㄥˊ</span> · bright</div><div class="mean">sun and moon together</div></div><div class="ex"><div class="row"><span class="part kai" lang="zh-Hant">木<small>tree</small></span><span class="plus">+</span><span class="part kai" lang="zh-Hant">木<small>tree</small></span><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">林</span></div><div class="say"><i>lín</i><span class="zz" lang="zh-Hant">ㄌㄧㄣˊ</span> · woods</div><div class="mean">two trees</div></div></div></div><div class="type" id="sound"><div class="type-head"><span class="zh kai" lang="zh-Hant">形聲</span><span class="py">xíngshēng</span><span class="zz" lang="zh-Hant">ㄒㄧㄥˊ ㄕㄥ</span><h3>Meaning + sound</h3></div><p class="idea">One part gives the meaning; one part gives the sound.</p><p class="note">Most characters are built this way.</p><div class="key"><span class="m">Blue part = meaning</span><span class="s">Red part = sound</span></div><div class="ex-grid"><div class="ex"><div class="row"><span class="part m kai" lang="zh-Hant">女<small>woman</small></span><span class="plus">+</span><span class="part s kai" lang="zh-Hant">馬<small>mǎ</small></span><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">媽</span></div><div class="say"><i>mā</i><span class="zz" lang="zh-Hant">ㄇㄚ</span> · mum</div></div><div class="ex"><div class="row"><span class="part m kai" lang="zh-Hant">日<small>sun</small></span><span class="plus">+</span><span class="part s kai" lang="zh-Hant">青<small>qīng</small></span><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">晴</span></div><div class="say"><i>qíng</i><span class="zz" lang="zh-Hant">ㄑㄧㄥˊ</span> · sunny</div></div><div class="ex"><div class="row"><span class="part m kai" lang="zh-Hant">扌<small>手 · hand</small></span><span class="plus">+</span><span class="part s kai" lang="zh-Hant">包<small>bāo</small></span><span class="arrow" aria-hidden="true">→</span><span class="big kai" lang="zh-Hant">抱</span></div><div class="say"><i>bào</i><span class="zz" lang="zh-Hant">ㄅㄠˋ</span> · to hug</div></div></div><div class="side"><h4>Side shapes 偏旁</h4><p>On the left side, some parts get slimmer. Same meaning, new shape:</p><div class="side-row"><div class="sd"><span class="kai" lang="zh-Hant">人</span><span class="to" aria-hidden="true">→</span><span class="kai s2" lang="zh-Hant">亻</span><small>person<br><span lang="zh-Hant">休 你</span></small></div><div class="sd"><span class="kai" lang="zh-Hant">手</span><span class="to" aria-hidden="true">→</span><span class="kai s2" lang="zh-Hant">扌</span><small>hand<br><span lang="zh-Hant">抱 打</span></small></div><div class="sd"><span class="kai" lang="zh-Hant">水</span><span class="to" aria-hidden="true">→</span><span class="kai s2" lang="zh-Hant">氵</span><small>water<br><span lang="zh-Hant">清 洋</span></small></div><div class="sd"><span class="kai" lang="zh-Hant">心</span><span class="to" aria-hidden="true">→</span><span class="kai s2" lang="zh-Hant">忄</span><small>heart<br><span lang="zh-Hant">情 快</span></small></div></div></div></div>
+</div></section>
+
+<section id="family"><div class="wrap">
+  <h2>A sound family: <span class="kai" lang="zh-Hant">青</span></h2>
+  <p class="sub">These all use <span lang="zh-Hant">青</span> as the sound part. The other part tells you the meaning.</p>
+  <div class="fam"><div class="f base"><b class="kai" lang="zh-Hant">青</b><i>qīng</i><span class="zz" lang="zh-Hant">ㄑㄧㄥ</span><small>blue-green</small></div><div class="f"><b class="kai" lang="zh-Hant">清</b><i>qīng</i><span class="zz" lang="zh-Hant">ㄑㄧㄥ</span><small><span lang="zh-Hant">氵</span> 水 water · clear</small></div><div class="f change"><b class="kai" lang="zh-Hant">晴</b><i>qíng</i><span class="zz" lang="zh-Hant">ㄑㄧㄥˊ</span><small><span lang="zh-Hant">日</span> sun · sunny</small></div><div class="f change"><b class="kai" lang="zh-Hant">請</b><i>qǐng</i><span class="zz" lang="zh-Hant">ㄑㄧㄥˇ</span><small><span lang="zh-Hant">言</span> speech · please</small></div><div class="f change"><b class="kai" lang="zh-Hant">情</b><i>qíng</i><span class="zz" lang="zh-Hant">ㄑㄧㄥˊ</span><small><span lang="zh-Hant">忄</span> 心 heart · feeling</small></div><div class="f change"><b class="kai" lang="zh-Hant">精</b><i>jīng</i><span class="zz" lang="zh-Hant">ㄐㄧㄥ</span><small><span lang="zh-Hant">米</span> rice · refined</small></div></div>
+  <p style="margin-top:18px;max-width:44em">Same sound part, but three different tones, and <span lang="zh-Hant">精</span> even moves from <i>q</i> to <i>j</i>. The sound part is a hint, not a promise. That’s why the <a href="mouth-guide.html">mouth guide</a> teaches each sound and tone on its own.</p>
+</div></section>
+
+<section class="band" id="other"><div class="wrap">
+  <h2>The other two</h2>
+  <p class="sub">These two are about how characters are used, not how they’re built.</p>
+  <div class="other"><div class="o"><h3><span class="zh kai" lang="zh-Hant">轉注</span>Characters that explain each other</h3><p><i>zhuǎnzhù</i> <span lang="zh-Hant">ㄓㄨㄢˇ ㄓㄨˋ</span></p><p>The classic pair is 老 (old) and 考, which in old texts also meant “old”. Scholars still debate exactly what this group means.</p></div><div class="o"><h3><span class="zh kai" lang="zh-Hant">假借</span>Borrowed for the sound</h3><p><i>jiǎjiè</i> <span lang="zh-Hant">ㄐㄧㄚˇ ㄐㄧㄝˋ</span></p><p>來 began as a picture of wheat. It was borrowed to write the word “come”, because the two words sounded alike.</p></div></div>
+</div></section>
+
+<section id="quiz"><div class="wrap">
+  <h2 style="text-align:center">Quiz: which way was it built?</h2>
+  <div class="quiz" id="qbox">
+    <div class="count" id="qcount"></div>
+    <div class="q-ch kai" lang="zh-Hant" id="qch"></div>
+    <div class="q-say" id="qsay"></div>
+    <div class="choices" id="qchoices"></div>
+    <div class="fb" id="qfb" aria-live="polite"></div>
+    <div id="qnext"></div>
+  </div>
+  <noscript><p style="text-align:center">Turn on JavaScript to play the quiz.</p></noscript>
+</div></section>
+<section class="nextstep band" aria-label="Next step"><div class="wrap"><div class="nx"><a class="nx-main" href="plan.html"><small>Path done · keep going</small><b>Your checklist →</b><span>Tell me your goal, then tick off what you’ve done.</span></a><div class="nx-side"><a href="zhuyin.html">← Step 2 · <span lang="zh-Hant">注音</span> Basics</a><a href="mouth-guide.html">All 14 mouth diagrams</a></div></div></div></section>
+</main>
+
+<script>
+(function () {
+  var Q = [{"ch": "月", "zy": "ㄩㄝˋ", "py": "yuè", "en": "moon", "a": "象形", "why": "It began as a drawing of a crescent moon."}, {"ch": "末", "zy": "ㄇㄛˋ", "py": "mò", "en": "tip, end", "a": "指事", "why": "It’s 木 (tree) with a mark at the top: the tip of the tree."}, {"ch": "森", "zy": "ㄙㄣ", "py": "sēn", "en": "forest", "a": "會意", "why": "Three trees together make a forest."}, {"ch": "洋", "zy": "ㄧㄤˊ", "py": "yáng", "en": "ocean", "a": "形聲", "why": "氵 (水, water) gives the meaning, and 羊 <i>yáng</i> gives the sound."}, {"ch": "爸", "zy": "ㄅㄚˋ", "py": "bà", "en": "dad", "a": "形聲", "why": "父 (father) gives the meaning, and 巴 <i>bā</i> gives the sound."}];
+  var LABEL = {'象形': 'Pictures', '指事': 'Pointers', '會意': 'Idea combos', '形聲': 'Meaning + sound'};
+  var i = 0, score = 0, done = false;
+  var $ = function (id) { return document.getElementById(id); };
+  function btn(text, fn, cls) { var b = document.createElement('button'); b.type = 'button'; b.className = cls || 'btn';
+    b.textContent = text; b.addEventListener('click', fn); return b; }
+  function show() {
+    var q = Q[i]; done = false;
+    $('qcount').textContent = 'QUESTION ' + (i + 1) + ' OF ' + Q.length;
+    $('qch').textContent = q.ch;
+    $('qsay').innerHTML = '<i>' + q.py + '</i><span class="zz" lang="zh-Hant">' + q.zy + '</span> · ' + q.en;
+    $('qfb').innerHTML = ''; $('qnext').innerHTML = '';
+    var box = $('qchoices'); box.innerHTML = '';
+    Object.keys(LABEL).forEach(function (k) {
+      var b = document.createElement('button'); b.type = 'button'; b.dataset.k = k;
+      b.innerHTML = '<span lang="zh-Hant" style="font-size:18px;color:inherit;font-weight:700">' + k + '</span><span>' + LABEL[k] + '</span>';
+      b.addEventListener('click', function () { pick(k, b); }); box.appendChild(b);
+    });
+  }
+  function pick(k, b) {
+    if (done) return; done = true;
+    var q = Q[i], ok = k === q.a;
+    if (ok) score++;
+    Array.prototype.forEach.call($('qchoices').children, function (c) {
+      if (c.dataset.k === q.a) c.classList.add('right'); else if (c === b) c.classList.add('wrong');
+      c.setAttribute('aria-disabled', 'true');
+    });
+    $('qfb').innerHTML = (ok ? '<b class="ok">✓ Right!</b> ' : '<b class="no">✗ Not quite.</b> It’s <span lang="zh-Hant">' + q.a + '</span> (' + LABEL[q.a] + '). ') + q.why;
+    var last = i === Q.length - 1;
+    $('qnext').appendChild(btn(last ? 'See your score' : 'Next question', last ? end : function () { i++; show(); }, 'btn primary'));
+  }
+  function end() {
+    $('qcount').textContent = 'YOUR SCORE';
+    $('qch').textContent = score + ' / ' + Q.length;
+    $('qsay').textContent = score === Q.length ? 'Perfect. You can read how characters are built.' : 'Have another look at the four groups, then try again.';
+    $('qchoices').innerHTML = ''; $('qfb').innerHTML = '';
+    var n = $('qnext'); n.innerHTML = '';
+    n.appendChild(btn('Try again', function () { i = 0; score = 0; show(); }, 'btn primary'));
+  }
+  show();
+})();
+</script>
+<footer><div class="wrap">
+  <span><a href="mouth-guide.html">Mouth guide</a></span>
+  <span>© Pinyin Trap · No ads. No tracking. No sign-up.</span>
+</div></footer>
+<div class="sup" data-support-box><a class="sup-tab" href="https://ko-fi.com/pinrong" target="_blank" rel="noopener" data-support aria-controls="sup-pop" aria-expanded="false" aria-label="Koha: support Pinyin Trap"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C12 20 3 14.5 3 8.8C3 6.1 5.1 4 7.7 4C9.5 4 11 5 12 6.5C13 5 14.5 4 16.3 4C18.9 4 21 6.1 21 8.8C21 14.5 12 20 12 20Z" fill="currentColor"/></svg><span>Koha</span></a><div class="sup-pop" id="sup-pop" role="dialog" aria-label="Koha: support Pinyin Trap" hidden><button type="button" class="sup-x" aria-label="Close">×</button><p class="sup-h">Koha: say thanks, any amount</p><p><b>Koha</b> is the Māori word for a gift. In New Zealand it often means “pay what you like”.</p><p>Pinyin Trap is made by one person in Wellington, a native Taiwan Mandarin speaker. No ads, no sign-up, nothing to buy.</p><p>Your koha helps me:</p><ul><li>record the sounds in my own voice</li><li>draw new mouth diagrams and posts</li><li>keep this site free for everyone</li></ul><a class="sup-go" href="https://ko-fi.com/pinrong" target="_blank" rel="noopener"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C12 20 3 14.5 3 8.8C3 6.1 5.1 4 7.7 4C9.5 4 11 5 12 6.5C13 5 14.5 4 16.3 4C18.9 4 21 6.1 21 8.8C21 14.5 12 20 12 20Z" fill="currentColor"/></svg>Give a koha on Ko-fi</a><p class="sup-s">Any amount. Opens Ko-fi in a new tab. Thank you!</p></div></div><script>
+(function () {   // Support 小卡：點分頁打開／再點、按 ×、點外面或 Esc 關掉
+  var box = document.querySelector('[data-support-box]'); if (!box || box.hidden) return;
+  var tab = box.querySelector('.sup-tab'), pop = box.querySelector('.sup-pop'), x = box.querySelector('.sup-x'), go = box.querySelector('.sup-go');
+  function open() { pop.hidden = false; tab.setAttribute('aria-expanded', 'true'); go.focus(); }
+  function close(back) { pop.hidden = true; tab.setAttribute('aria-expanded', 'false'); if (back) tab.focus(); }
+  tab.addEventListener('click', function (e) { e.preventDefault(); if (pop.hidden) open(); else close(false); });
+  x.addEventListener('click', function () { close(true); });
+  document.addEventListener('click', function (e) { if (!pop.hidden && !box.contains(e.target)) close(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(true); });
+})();
+</script><script>
+(function () {   // 右側時間軸：每一段一個點；目前這段亮、讀過的變藍，線條填到你讀到的位置
+  var rail = document.querySelector('.rail'); if (!rail) return;
+  var secs = [].slice.call(document.querySelectorAll('main > section')); if (secs.length < 2) return;
+  var ol = rail.querySelector('ol'), items = [];
+  function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+  secs.forEach(function (sec, i) {
+    if (!sec.id) sec.id = 'part-' + (i + 1);
+    var h = sec.querySelector('h2'), name = i === 0 ? 'Top' : (sec.getAttribute('aria-label') || (h ? h.textContent : 'Part ' + (i + 1)));
+    name = name.replace(/\s+/g, ' ').trim();
+    var li = document.createElement('li'), a = document.createElement('a');
+    a.href = '#' + sec.id; a.setAttribute('aria-label', name);
+    a.innerHTML = '<span class="dot"></span><span class="tip">' + esc(name) + '</span>';
+    li.appendChild(a); ol.appendChild(li); items.push({sec: sec, a: a});
+  });
+  var fill = document.createElement('span'); fill.className = 'fill'; fill.setAttribute('aria-hidden', 'true'); ol.insertBefore(fill, ol.firstChild);
+  rail.hidden = false;
+  function size() { ol.style.height = Math.min(rail.clientHeight - 30, (items.length - 1) * 64 + 12) + 'px'; }
+  function upd() {
+    var y = innerHeight * 0.35, cur = 0, frac = 0, h = document.documentElement;
+    items.forEach(function (it, i) { var r = it.sec.getBoundingClientRect(); if (r.top <= y) { cur = i; frac = Math.min(1, Math.max(0, (y - r.top) / Math.max(1, r.height))); } });
+    if (h.scrollTop + innerHeight >= h.scrollHeight - 2) { cur = items.length - 1; frac = 1; }
+    items.forEach(function (it, i) {
+      it.a.classList.toggle('cur', i === cur); it.a.classList.toggle('done', i < cur);
+      if (i === cur) it.a.setAttribute('aria-current', 'location'); else it.a.removeAttribute('aria-current');
+    });
+    var n = items.length - 1, p = Math.min(1, (cur + (cur < n ? frac : 0)) / n);
+    fill.style.transform = 'scaleY(' + p.toFixed(3) + ')';
+  }
+  size(); upd();
+  addEventListener('scroll', upd, {passive: true});
+  addEventListener('resize', function () { size(); upd(); });
+})();
+</script><script>
+(function () {   // 手機選單：點外面或按 Esc 就收起來
+  function shut(back) { var d = document.querySelector('details.menu[open]'); if (!d) return; d.removeAttribute('open'); if (back) d.querySelector('summary').focus(); }
+  document.addEventListener('click', function (e) { var d = document.querySelector('details.menu[open]'); if (d && !d.contains(e.target)) shut(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') shut(true); });
+})();
+</script><script>
+(function () {
+  if (!window.matchMedia || !matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var r = document.createElement('div'); r.className = 'cursor-ring'; r.setAttribute('aria-hidden', 'true'); document.body.appendChild(r);
+  var x = -100, y = -100, tx = -100, ty = -100;
+  addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    tx = e.clientX; ty = e.clientY; r.classList.add('on');
+    var t = e.target && e.target.closest ? e.target : null;
+    r.classList.toggle('link', !!(t && t.closest('a,button,.btn,summary,label')));
+    r.classList.toggle('off', !!(t && t.closest('[data-no-ring]')));
+  }, {passive: true});
+  addEventListener('pointerdown', function () { r.classList.add('down'); });
+  addEventListener('pointerup', function () { r.classList.remove('down'); });
+  document.documentElement.addEventListener('mouseleave', function () { r.classList.remove('on'); });
+  (function loop() { x += (tx - x) * 0.22; y += (ty - y) * 0.22; r.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)'; requestAnimationFrame(loop); })();
+})();
+</script>
+</body>
+</html>
