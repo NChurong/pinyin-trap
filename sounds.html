@@ -294,6 +294,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justif
 [data-support-box] .sup-in svg{flex:none;width:12px;height:12px;margin:0;transform:rotate(-90deg)}
 [data-support-box] .sup-in span{line-height:1}
 .rail a{margin:0}
+</style><style>
+.zhsw{display:inline-flex;flex:none;border:1.5px solid #e7dcc6;border-radius:999px;background:#fff;padding:2px}
+.zhsw button{appearance:none;border:0;margin:0;background:transparent;color:#6b6355;border-radius:999px;min-width:28px;height:30px;padding:0 5px;font:700 14px/1 system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.zhsw.zh-label button{min-width:35px;height:34px}
+.zhsw small{font-size:9.5px;font-weight:600;line-height:1;letter-spacing:.01em}
+.zhsw button[aria-pressed="true"]{background:#1479a8;color:#fff}
+.zhsw button:focus-visible{outline:3px solid #c63a2f;outline-offset:2px}
+header.top .wrap{gap:10px}header.top .brand{margin-right:auto}header.top nav.main{margin-right:8px}
+@media (max-width:430px){header.top .word{letter-spacing:.12em;font-size:14px}header.top .menu summary{padding:7px 12px}header.top .wrap{gap:7px}}
+@media (max-width:374px){header.top .word{letter-spacing:.05em;font-size:12.5px}header.top .brand{gap:6px}}
+@media (max-width:344px){header.top .word{display:none}}
+.hans [lang="zh-Hans"]:not(.kai){font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif}
+.hansnote{display:none;margin:12px 0 0;font-size:15px;color:#6b6355}.hans .hansnote{display:block}
+.hans-only{display:none}.hans .hans-only{display:inline}
+@media print{.zhsw{display:none}}
 </style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -301,6 +316,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justif
   <a class="brand" href="index.html" aria-label="Pinyin Trap home"><img src="data:image/png;base64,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HixfnG9t6HZWtfSXpcZmxek6hvxrXq98+egFidU2lsCHphSxGE53Or7x/P5tlY1zshPL85I+sQ2esA1suiWn4qElpcn/29ksyojVoN67eeHds3K6hvwHm3pWFqbMy4oHhB7edepn++oYDEQqRni8BUeMwn95uGH21n29nuD6GVk6JbujxuaP8K9vnPvmhrkmtUL4+75v0VFSypg37prz+JIpg05fnyc4Iy0uxJN4nfKp/ece31srMvpql30wAIuhpsPx4F9Onu91LchJNKrlVS393UO+O6dlPbOyJN2kJZQCGiGvKDbTUUSfXlFi0ii27K42ahQxKnmEJ4k65bOHGlKMmgfm5gl03MM0dvzo8IQ8e7D+0IXe24tT00yaCwOeA+e7pqbGvrx25srCFNEb+j9idLFKLxD6gwUFBqXsoZ0ndVgGAAKlJo385wfOrSpMscaoKaXj2uzBjhOdM13O7+869YltoDjZdMw28EF9R6ZZ/+K3Z917S46SZUQF8qUZDEBINO333ZIjZ/D9fz6hVbAMAMOAL8w7AmFrjHq8s9TseBRUazsdy16pcATCSjlb1+30hflta2dtnJ6lV8q+VHBG2CIGntBNM7IQQpvfPa6UMe4QtyAncVKCgY5//wJ7fRNI6At8/+GCarvd7g8VJhlLkk1rpqYtybfIGDwcYWC4jtTXFUZahexn++qK1YqX184azoSM5I4SNGYZEvY6usXCPBE+fXRXqQDRGG2enbs4LylRp9J92sctBl83khVkMRBK7yhOXVWYzDJY3MnnxedKU1aQE8T6kqRmHgAUDM426xp6XIeae7xhTsw6o8911OeY9TqlTCBUdOqYsWjMxQACpSKdEWVH/Js2p2/32Q4WgzVGfeMHcNQStLe+c3pq3K2TLJxA3jvXWZgUU5Js+nwv0xfZb3TD3bKfdufBiDO079d3shjm5yQMeEOvHrt4adArESBxP/NzErpd/p8fODvgC909PesnS4v3N3YHOWF2hvkqRuOnO+GLjcOOGluRxahVyDa8daSueygrTreyMDk5RnNl/9KNhR+zDTyy65RA6SeP3vZBQ1dxsik7TjdRE1His/nwfFdmrM4VjCzZdnDjzKwflxelGDVSz82LgdWVg7PqtY/coUjl95buqLGtK8sANAGAxKfS5Qo09LqmWo0ZT+5+Ze2sf5qV/elu6QjabzS7vE4JEpNehNDMJ3c9u6qsINHAAIidcROy9pzrKM+zrPljZYZJ+9LaWRGBiHNXE+Yoio4Ji+Hfb53yQlVT1cNL3zjZ0ub0Y5B6LhMQCnA8i3GfN3imy/nWhrlibyQGoAKPCBXCIRIOI0qBZRm1BjAAK5PCk8aAKEKLc5OePVTv8IfWl2X4IzwWr0pLiBOIWat8/cSlvHiDWasUVRIVhMbvbw7YWnSFxerMbIQQ7/UMHT8KGOf94jlNdh4lBK5hlpW9kb4WQChGLecEMnvrPr1KBtJ373xmlOiy3be6KEUcXUAAVBCCHW3hvh7rhu94G+q4oaG4JcvcNSc9dad5t0sKCRJPkl4p23XvfF+ERxO6xDGO5Bj1FReJCgKwLKs3AINdx4+Gerv1xSXyWDNWKkf1GG80WGUxnpluRjfTEr89MAwVhHBfb8DWknzPZioICGNvYz3lecyy0r4/SBw+uRnQfGaeWggGNNl5iavXUIFEHIMR+6A6M9u66Tu+xgYhGJAUEDMhjU1fqpg4zlA63VNXO/RJVcp9D2oLijp//yKiNOH2taOyYl/fV3RRSikFhkEYA8MgAPF3KpBRTYGyX1c+jEbrOX1Kk19gzcgKtNlcJ4/Fli9DlLpOHdNOKoi+ogshhLz1dbzbhTCDKBlOcQMgAH3JdKxQRAF9pTrMJkYLkZEzijCal8FEJSj6oskooCigKKAooCigKKAooOiKAooCigKSfv0Pm+BYEXdAlWwAAAAASUVORK5CYII=" alt="" width="40" height="40"><span class="word">PINYIN TRAP</span></a>
   <nav class="main" aria-label="Main"><a href="sounds.html" aria-current="page">Sounds</a><a href="zhuyin.html"><span lang="zh-Hant">注音</span> Basics</a><a href="characters.html">Characters</a><a href="plan.html">My checklist</a></nav>
   <details class="menu"><summary>Menu</summary><nav class="list" aria-label="Main"><a href="index.html">Home</a><a href="sounds.html" aria-current="page">Sounds</a><a href="zhuyin.html"><span lang="zh-Hant">注音</span> Basics</a><a href="characters.html">Characters</a><a href="plan.html">My checklist</a></nav></details>
+  <div class="zhsw zh-label" data-script-sw role="group" aria-label="Chinese characters"><button type="button" data-script-pick="hans" aria-pressed="false" aria-label="Simplified Chinese characters" title="Simplified"><span lang="zh-Hans">简</span><small aria-hidden="true">Simp</small></button><button type="button" data-script-pick="hant" aria-pressed="true" aria-label="Traditional Chinese characters" title="Traditional"><span lang="zh-Hant">繁</span><small aria-hidden="true">Trad</small></button></div>
 </div></header><nav class="pathbar" aria-label="Learning path"><div class="wrap"><span class="lab">Path</span><ol><li class=cur><a href="sounds.html" aria-label="Step 1: Sounds 發音" aria-current=step><span class="n">1</span><span class="t">Sounds</span></a></li><li><a href="zhuyin.html" aria-label="Step 2: 注音 Basics"><span class="n">2</span><span class="t"><span lang="zh-Hant">注音</span><span class="long"> Basics</span></span></a></li><li><a href="characters.html" aria-label="Step 3: Characters 漢字"><span class="n">3</span><span class="t">Characters</span></a></li></ol></div></nav><nav class="rail" aria-label="On this page" hidden><ol></ol><span class="tail" aria-hidden="true"></span></nav>
 
 <main id="main">
@@ -573,5 +589,43 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justif
   (function loop() { x += (tx - x) * 0.22; y += (ty - y) * 0.22; r.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)'; requestAnimationFrame(loop); })();
 })();
 </script>
-</body>
+<script>(function () {   // 简／繁切換：預設繁體；選擇記在這台裝置。換掉畫面上的字，不動注音和拼音
+  var M = {"標":"标","體":"体","發":"发","漢":"汉","謝":"谢","魚":"鱼","鯨":"鲸","風":"风","圖":"图","開":"开","動":"动","輪":"轮","選":"选","暫":"暂","張":"张","捲":"卷","點":"点","頁":"页","關":"关","側":"侧","時":"时","間":"间","軸":"轴","個":"个","這":"这","讀":"读","過":"过","變":"变","藍":"蓝","線":"线","條":"条","機":"机","單":"单","來":"来"}, FIXED = false, KEY = 'pinyintrap.script', hans = false, orig = new WeakMap();
+  var btns = [].slice.call(document.querySelectorAll('[data-script-pick]')), re = new RegExp('[' + Object.keys(M).join('') + ']', 'g');
+  function conv(s) { return s.replace(re, function (c) { return M[c]; }); }
+  function skip(el) { return !el || el.closest('script,style,[data-script-sw],[data-keep-hant]') || (FIXED && el.closest('main,title')); }
+  function text(n) {
+    if (skip(n.parentElement)) return;
+    if (hans) { var s = conv(n.data); if (s !== n.data) { orig.set(n, [n.data, s]); n.data = s; } }
+    else { var o = orig.get(n); if (o && n.data === o[1]) n.data = o[0]; orig.delete(n); }
+  }
+  function attrs(el) {
+    if (skip(el)) return;
+    ['aria-label', 'alt', 'title'].forEach(function (a) {
+      var v = el.getAttribute(a), k = 'data-hant-' + a; if (!v) return;
+      if (hans) { var s = conv(v); if (s !== v) { el.setAttribute(k, v); el.setAttribute(a, s); } }
+      else if (el.hasAttribute(k)) { el.setAttribute(a, el.getAttribute(k)); el.removeAttribute(k); }
+    });
+    var l = el.getAttribute('lang');
+    if (hans && /^zh-Hant/.test(l)) { el.setAttribute('data-hant-lang', l); el.setAttribute('lang', 'zh-Hans'); }
+    else if (!hans && el.hasAttribute('data-hant-lang')) { el.setAttribute('lang', el.getAttribute('data-hant-lang')); el.removeAttribute('data-hant-lang'); }
+  }
+  function walk(root) {
+    if (root.nodeType === 3) return text(root);
+    if (root.nodeType !== 1) return;
+    attrs(root); [].forEach.call(root.querySelectorAll('*'), attrs);
+    var w = document.createTreeWalker(root, 4), n, L = []; while ((n = w.nextNode())) L.push(n); L.forEach(text);
+  }
+  var mo = new MutationObserver(function (ms) { if (hans) { ms.forEach(function (m) { if (m.type === 'characterData') text(m.target); else [].forEach.call(m.addedNodes, walk); }); mo.takeRecords(); } });
+  function set(v, save) {
+    mo.disconnect(); hans = v; document.documentElement.classList.toggle('hans', v); walk(document.documentElement);
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', String((b.getAttribute('data-script-pick') === 'hans') === v)); });
+    if (save) try { localStorage.setItem(KEY, v ? 'hans' : 'hant'); } catch (e) {}
+    if (v) mo.observe(document.body, {childList: true, subtree: true, characterData: true});
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { set(b.getAttribute('data-script-pick') === 'hans', true); }); });
+  var s = null; try { s = localStorage.getItem(KEY); } catch (e) {}
+  if (s === 'hans') set(true, false);
+})();
+</script></body>
 </html>
